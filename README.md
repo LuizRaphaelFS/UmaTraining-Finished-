@@ -1,4 +1,6 @@
-A C# console game by Lyn Myrk, inspired by Uma Musume.
+# DETAILS:
+
+A C# console game by Lyn Myrk (me!), inspired by Uma Musume.
 
 Name your horse, train SPEED, STAMINA, POWER, GUTS and WIT for 11 turns, manage your ENERGY, and enter the debut race.
 
